@@ -1,5 +1,7 @@
 # 开题答辩材料
 
+当前外文材料为《Informed Voting》的[英文原文 Markdown](Informed%20Voting/Informed%20Voting（英文原文）.md)和[中文节选译文](Informed%20Voting/Informed%20Voting（中文译文）.md)。
+
 以下是 2026 年 12 月 10 日形成的四项开题材料。准备提交时，以本届学院通知核对字数、合并方式、文件命名、表单与签字栏。
 
 | 材料 | 本地文件 | 内容与出处 |
